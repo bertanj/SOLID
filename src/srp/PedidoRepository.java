@@ -1,0 +1,17 @@
+package srp;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class PedidoRepository {
+    private final List<Pedido> pedidos = new ArrayList<>();
+
+    public void salvar(Pedido pedido) {
+        pedidos.add(pedido);
+        System.out.println("[Repository] Pedido #" + pedido.getId() + " salvo.");
+    }
+
+    public List<Pedido> listar() {
+        return pedidos;
+    }
+}
